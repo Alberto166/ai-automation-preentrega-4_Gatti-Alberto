@@ -71,7 +71,7 @@ Para ejecutar el pipeline completo de forma local, abrí **tres terminales** con
 
 1. **Terminal 1 — Iniciar el servidor de MLflow:**
    ```bash
-   mlflow server --host 127.0.0.1 --port 5000
+   python -m mlflow server --host 127.0.0.1 --port 5000
    ```
    *(Interfaz disponible en `http://127.0.0.1:5000`)*
 
